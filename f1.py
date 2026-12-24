@@ -1,1 +1,2 @@
-print("This is f2 file")
+print("This is f1 file")
+print("This is f1 file for release")
